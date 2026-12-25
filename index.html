@@ -182,9 +182,9 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 @media(max-width:760px){footer .cols{grid-template-columns:minmax(0,1fr)}}
 
 /* WHATSAPP */
-.wa{position:fixed;right:18px;bottom:84px;z-index:8;display:inline-flex;align-items:center;gap:8px;background:var(--cu);color:#fff;text-decoration:none;font:600 15px Inter,sans-serif;padding:0 18px;min-height:52px;border-radius:26px;box-shadow:0 6px 20px rgba(0,0,0,.22)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:8;display:inline-flex;align-items:center;gap:8px;background:var(--cu);color:#fff;text-decoration:none;font:600 14px Inter,sans-serif;padding:0 16px;min-height:44px;border-radius:22px;box-shadow:0 6px 20px rgba(0,0,0,.22)}
 .wa:hover{background:#a24e1f}.wa:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
-@media(max-width:480px){.wa span{display:none}.wa{padding:0;width:52px;justify-content:center}}
+@media(max-width:480px){.wa span{display:none}.wa{padding:0;width:48px;min-height:48px;justify-content:center}}
 
 /* CALCULATOR */
 .cbox{margin-top:56px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);border:1px solid var(--line);border-radius:20px;overflow:hidden}
@@ -226,12 +226,17 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 .mlist li{display:flex;gap:14px}.mlist li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--cu);margin-top:10px}
 .clist li{color:var(--soft)}.clist b{display:block;color:var(--ink);font:700 18px Archivo,sans-serif;margin-bottom:4px}
 @media(max-width:860px){.ab-intro,.values,.mc{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){padding-left:0;border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}.vlist li{grid-template-columns:40px minmax(0,1fr)}.vlist span{grid-column:2}.vision::after{width:220px;height:300px;right:-70px}}
+
+/* ALSO ON REQUEST */
+.also{margin-top:20px;border:1px solid var(--line);border-radius:20px;padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,4fr);gap:clamp(18px,3vw,40px);align-items:start}
+.also h3{font-size:20px}.also p{margin-top:8px;color:var(--soft);font-size:16px}
+@media(max-width:860px){.also{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
-.za-btn{position:fixed;right:18px;bottom:148px;z-index:9;display:inline-flex;align-items:center;gap:8px;background:var(--char);color:#fff;border:1.5px solid var(--cu);font:600 15px Inter,sans-serif;padding:0 18px;min-height:52px;border-radius:26px;box-shadow:0 6px 20px rgba(0,0,0,.28);cursor:pointer}
+.za-btn{position:fixed;right:18px;bottom:72px;z-index:9;display:inline-flex;align-items:center;gap:8px;background:var(--char);color:#fff;border:1.5px solid var(--cu);font:600 14px Inter,sans-serif;padding:0 16px;min-height:44px;border-radius:22px;box-shadow:0 6px 20px rgba(0,0,0,.28);cursor:pointer}
 .za-btn:hover{background:#2b2a2b}.za-btn:focus-visible,.za-x:focus-visible,.za-chip:focus-visible,.za-act:focus-visible,.za-f button:focus-visible{outline:3px solid #e39a6b;outline-offset:2px}
 .za-btn .dot{width:8px;height:8px;border-radius:50%;background:#e39a6b;box-shadow:0 0 0 3px rgba(227,154,107,.25)}
-.za{position:fixed;right:18px;bottom:212px;z-index:10;width:min(390px,calc(100vw - 24px));height:min(560px,calc(100vh - 236px));display:none;flex-direction:column;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.35);overflow:hidden}
+.za{position:fixed;right:18px;bottom:128px;z-index:10;width:min(390px,calc(100vw - 24px));height:min(560px,calc(100vh - 150px));display:none;flex-direction:column;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.35);overflow:hidden}
 .za.open{display:flex;animation:zaIn .22s ease}
 @keyframes zaIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .za-h{background:var(--char);color:#fff;padding:14px 14px 14px 16px;display:flex;align-items:center;gap:12px}
@@ -253,7 +258,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 .za-f input:focus-visible{outline:3px solid var(--cu);outline-offset:0}
 .za-f button{min-width:48px;min-height:44px;border-radius:10px;border:0;background:var(--cu);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .za-note{font-size:11.5px;color:var(--soft);text-align:center;padding:0 12px 10px;margin:0}
-@media(max-width:480px){.za-btn span.t{display:none}.za-btn{padding:0;width:52px;justify-content:center}.za-btn .dot{display:none}.za{right:12px;left:12px;width:auto;bottom:212px;height:min(540px,calc(100vh - 226px))}}
+@media(max-width:480px){.za-btn span.t{display:none}.za-btn{padding:0;width:48px;min-height:48px;justify-content:center;bottom:76px}.za-btn .dot{display:none}.za{right:12px;left:12px;width:auto;bottom:134px;height:min(540px,calc(100vh - 148px))}}
 @media print{.za,.za-btn{display:none}}
 </style>
 </head>
@@ -293,17 +298,19 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <div class="rv">
     <p class="eyebrow">Fuel supply · Republic of South Sudan</p>
     <h1>Reliable fuel supply for South Sudan<span>.</span></h1>
-    <p class="lead">ZAYN Petroleum Company Limited delivers diesel, petrol and lubricants to organisations, government institutions and businesses across South Sudan, with formal quotations and a full record of every delivery.</p>
+    <p class="lead">ZAYN Petroleum Company Limited supplies diesel, petrol and lubricants to organisations, government institutions and businesses across South Sudan. We work with licensed depots and transport partners, and manage every order from quotation to a full record of every delivery.</p>
     <div class="btns"><a class="btn dark" href="#contact">Request a quotation</a><a class="btn line" href="#standards">Our standards</a></div>
   </div>
   <aside class="card snap rv" aria-labelledby="snap-h">
     <h2 id="snap-h">Company at a glance</h2>
     <dl>
       <div><dt>Legal name</dt><dd>ZAYN Petroleum Company Limited</dd></div>
-      <div><dt>Registered</dt><dd>Juba, Republic of South Sudan</dd></div>
+      <div><dt>Incorporated</dt><dd>26 June 2024, Juba, Republic of South Sudan</dd></div>
       <div><dt>Head office</dt><dd>City Mall, Malakia, Juba</dd></div>
       <div><dt>Core business</dt><dd>Fuel supply and delivery</dd></div>
-      <div><dt>Also provides</dt><dd>Construction and building materials</dd></div>
+      <div><dt>Also provides</dt><dd>Construction, building materials, water supply and safety equipment</dd></div>
+      <div><dt>Registration No.</dt><dd>COY-235LJZ</dd></div>
+      <div><dt>TIN</dt><dd>B202406286M4LGL</dd></div>
       <div><dt>Invoicing</dt><dd>USD or SSP, company bank accounts</dd></div>
     </dl>
   </aside>
@@ -323,7 +330,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <article class="main rv">
       <p class="eyebrow">Core business</p>
       <h3>Fuel supply and delivery</h3>
-      <p>Diesel, petrol and lubricants, delivered by tanker to your location, compound, camp or generator.</p>
+      <p>Diesel, petrol and lubricants from licensed depots, delivered by our contracted tanker partners to your location, compound, camp or generator.</p>
       <ul>
         <li>Bulk supply for generators, compounds and vehicle fleets</li>
         <li>Scheduled deliveries or delivery when you call</li>
@@ -343,6 +350,11 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <p>Stone, gravel, sand, steel, pipes, timber and other materials, delivered to your location.</p>
       <ul><li>Quantities checked on arrival</li><li>Other materials on request</li></ul>
     </article>
+  </div>
+  <div class="also rv">
+    <p class="eyebrow" style="margin:0">Also on request</p>
+    <div><h3>Water supply</h3><p>Clean water by tanker or in bottles through our supply partners, and pipeline supply when contracted.</p></div>
+    <div><h3>Safety equipment (PPE)</h3><p>Safety boots, helmets, gloves, coveralls, reflective vests and first aid kits.</p></div>
   </div>
 </div></section>
 
@@ -370,7 +382,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <div class="rv"><p class="eyebrow">For organisations and governments</p><h2 class="h2">Built to international standards</h2>
   <p class="lead">ZAYN is ready to work with international organisations, government institutions, contractors and private businesses. Every order follows the same clear rules.</p></div>
   <div class="std rv">
-    <div><span class="n">01</span><h3>Complete documents</h3><p>Registration, licences, tax and bank details, ready for vendor registration and tenders.</p></div>
+    <div><span class="n">01</span><h3>Complete documents</h3><p>Company registration, tax number (TIN) and bank details, ready for vendor registration and tenders.</p></div>
     <div><span class="n">02</span><h3>USD or SSP invoicing</h3><p>Formal quotations and invoices in US dollars or South Sudanese pounds, paid only to our company bank accounts.</p></div>
     <div><span class="n">03</span><h3>Clear pricing</h3><p>Unit prices, quantities and delivery terms in every quotation. No hidden charges.</p></div>
     <div><span class="n">04</span><h3>Records for every litre</h3><p>Every delivery and payment is recorded and can be reported to you.</p></div>
@@ -391,7 +403,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 <section class="sec alt cov" id="coverage"><div class="wrap">
   <div class="rv"><p class="eyebrow">Coverage</p><h2 class="h2">From Juba, to wherever you work</h2>
-  <p class="lead">Our head office is in Juba. We deliver by road to our clients' locations across South Sudan. Before every delivery, we agree with you on the route, the time and how to reach your location.</p></div>
+  <p class="lead">Our head office is in Juba. Together with our contracted transport partners, we deliver by road to our clients' locations across South Sudan. Before every delivery, we agree with you on the route, the time and how to reach your location.</p></div>
   <ul class="rv">
     <li>Juba and Central Equatoria <span>Head office</span></li>
     <li>Other states of South Sudan <span>By road, planned with you</span></li>
@@ -409,7 +421,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   </div>
 
   <dl class="facts rv">
-    <div><dt>Established</dt><dd>2025</dd></div>
+    <div><dt>Established</dt><dd>2024</dd></div>
     <div><dt>Head office</dt><dd>Juba</dd></div>
     <div><dt>Core business</dt><dd>Fuel supply</dd></div>
     <div><dt>Invoicing</dt><dd>USD &amp; SSP</dd></div>
@@ -451,16 +463,17 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <p>ZAYN is managed by a leadership team with operations in Juba and management support from the United States. The team brings experience from international companies and a strong focus on quality, safety and accountability.</p>
     </div>
   </div>
-  <p class="reg rv">Registered with the Central Equatoria State Chamber of Commerce, Industry &amp; Agriculture, Republic of South Sudan. Licences, tax certificate, capability statement and our safety, anti-fraud and PSEA policies are available on request.</p>
+  <p class="reg rv">Incorporated in Juba on 26 June 2024 under the Companies Act, 2012 · Registration No. COY-235LJZ · TIN B202406286M4LGL. Our tax certificate, capability statement and safety, anti-fraud and PSEA policies are available on request.</p>
 </div></section>
 
 <section class="sec alt faq" id="faq"><div class="wrap">
   <div class="rv"><p class="eyebrow">Questions</p><h2 class="h2">What our clients ask</h2></div>
   <div class="rv">
-    <details><summary>Which documents can you provide for vendor registration?</summary><p>Our company registration certificate, Chamber of Commerce certificate, bank confirmation letter, capability statement, and our health and safety, anti-fraud and PSEA policies. Tax documents are available on request.</p></details>
+    <details><summary>Which documents can you provide for vendor registration?</summary><p>Our Certificate of Incorporation (Registration No. COY-235LJZ), tax certificate (TIN B202406286M4LGL), bank confirmation letter, capability statement, and our health and safety, anti-fraud and PSEA policies.</p></details>
     <details><summary>In which currency do you quote and invoice?</summary><p>We quote and invoice in US dollars (USD) or South Sudanese pounds (SSP), as you prefer. Payments go only to our company bank accounts, one for each currency. We never ask for payment to a personal account.</p></details>
     <details><summary>How do you make sure the quantity is correct?</summary><p>Every delivery is measured, recorded and confirmed with a delivery note signed by your representative. Our invoice always matches the signed delivery notes.</p></details>
     <details><summary>Can you deliver outside Juba?</summary><p>Yes. We deliver by road to our clients' locations across South Sudan. Before we deliver, we agree with you on the route, the time and how to reach your location.</p></details>
+    <details><summary>Do you own your trucks and depots?</summary><p>Not yet. We work with licensed fuel depots and contracted tanker operators, and ZAYN manages every order: quotation, scheduling, quality checks, measured delivery, records and invoice. We plan to build our own fleet as we grow.</p></details>
     <details><summary>Is there a minimum order?</summary><p>No. We welcome first orders of any size, and we are ready to grow with you.</p></details>
     <details><summary>How do I report a concern?</summary><p>Write to info@zaynpetroleum.com, addressed to our management team. Every concern is recorded and followed up, and reports made in good faith are protected.</p></details>
   </div>
@@ -556,21 +569,24 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   const quote={t:'Request a quotation',go:'#contact'}, wa=q=>({t:'WhatsApp us',href:WA+(q?'?text='+encodeURIComponent(q):''),s:1}),
         mail=q=>({t:'Email us',href:'mailto:'+MAIL+'?subject='+encodeURIComponent('Question from website')+(q?'&body='+encodeURIComponent(q):''),s:1});
   const K={
-    services:{c:'What do you supply?',k:['service','supply','offer','provide','do you do','what do','product','business','sell'],
-      a:'ZAYN supplies:\n• Petroleum products: diesel, petrol and other products, delivered by tanker\n• Construction: earthworks, building and civil works\n• Building materials: delivered to your location\n\nWe serve organisations, government institutions, contractors and businesses across South Sudan.',
+    services:{c:'What do you supply?',k:['service','supply','offer','provide','do you do','what do','product','business','sell','water','ppe','safety equipment','helmet','boots','gloves'],
+      a:'ZAYN supplies:\n• Petroleum products: diesel, petrol and lubricants from licensed depots, delivered through our tanker partners\n• Construction: earthworks, building and civil works\n• Building materials: delivered to your location\n\nOn request we also supply water (by tanker, bottles or pipeline, through partners) and safety equipment (PPE).\n\nWe serve organisations, government institutions, contractors and businesses across South Sudan.',
       b:[quote,{t:'See our services',go:'#services',s:1}]},
     fuel:{c:'Fuel delivery',k:['fuel','diesel','petrol','gasoline','oil','lubricant','generator','tanker','litre','liter','jet','ago','pms'],
-      a:'We supply diesel, petrol and other petroleum products, delivered by tanker to your location, camp or generator.\n\nEvery delivery is measured and confirmed with a signed delivery note.\n\nTo get a price, tell us the product, quantity, delivery location and date.',
+      a:'We supply diesel, petrol and lubricants from licensed depots, delivered by our contracted tanker partners to your location, camp or generator.\n\nEvery delivery is measured and confirmed with a signed delivery note.\n\nTo get a price, tell us the product, quantity, delivery location and date.',
       b:[quote,wa('Hello ZAYN, I need fuel: ')]},
     quote:{c:'Get a quotation',k:['quote','quotation','price','cost','how much','rate','offer','rfq','tender','bid','order','buy'],
       a:'Prices follow the market, so we give a written quotation for each request, in US dollars (USD) or South Sudanese pounds (SSP).\n\nPlease send:\n1. Product or service\n2. Quantity\n3. Delivery location\n4. Date needed\n\nWe welcome first orders of any size.',
       b:[quote,mail('Quotation request:\nProduct/service:\nQuantity:\nLocation:\nDate:')]},
     areas:{c:'Where do you deliver?',k:['where','deliver','area','location','outside','state','city','town','region','juba','route','site','road','far'],
-      a:'We are based in Juba and deliver by road to our clients’ locations across South Sudan.\n\nBefore we deliver, we agree with you on the route, the time and how to reach your location.',
+      a:'We are based in Juba and, with our contracted transport partners, deliver by road to our clients’ locations across South Sudan.\n\nBefore we deliver, we agree with you on the route, the time and how to reach your location.',
       b:[quote,{t:'Our network',go:'#network',s:1}]},
     docs:{c:'Vendor documents',k:['document','vendor','registration','register','certificate','license','licence','prequal','compliance','paper','tax','tin','profile','capability'],
-      a:'For vendor registration we can provide:\n• Company registration certificate\n• Chamber of Commerce certificate\n• Bank confirmation letter\n• Capability statement\n• Health & safety, anti-fraud and PSEA policies\n\nTax documents are available on request.',
+      a:'For vendor registration we can provide:\n• Certificate of Incorporation (Reg. No. COY-235LJZ)\n• Tax certificate (TIN B202406286M4LGL)\n• Bank confirmation letter\n• Capability statement\n• Health & safety, anti-fraud and PSEA policies',
       b:[mail('Hello ZAYN, please send your vendor registration documents to:'),wa()]},
+    fleet:{c:'Own trucks?',k:['own truck','trucks','truck','fleet','depot','station','tanker','vehicle','own'],
+      a:'Not yet. We work with licensed fuel depots and contracted tanker operators.\n\nZAYN manages every order: quotation, scheduling, quality checks, measured delivery, records and invoice. We plan to build our own fleet as we grow.',
+      b:[quote]},
     pay:{c:'Payment & currency',k:['pay','payment','currency','usd','dollar','ssp','pound','bank','invoice','account','kcb','credit','terms'],
       a:'We quote and invoice in US dollars (USD) or South Sudanese pounds (SSP), as you prefer.\n\nPayments are made only to our company bank accounts, one for each currency. We never ask for payment to a personal account.',
       b:[quote]},
