@@ -231,6 +231,19 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 .also{margin-top:20px;border:1px solid var(--line);border-radius:20px;padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,4fr);gap:clamp(18px,3vw,40px);align-items:start}
 .also h3{font-size:20px}.also p{margin-top:8px;color:var(--soft);font-size:16px}
 @media(max-width:860px){.also{grid-template-columns:minmax(0,1fr)}}
+.model{background:var(--char);color:#fff;padding:clamp(72px,9vw,120px) 0;position:relative;overflow:hidden}
+.model .eyebrow{color:#e39a6b}.model .lead{color:#c9c9c6}
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:1px solid #333}
+.mgrid div{padding:34px 26px 10px 0}
+.mgrid div+div{padding-left:26px;border-left:1px solid #333}
+.mgrid h3{font-size:20px;letter-spacing:-.01em;color:#fff}
+.mgrid p{margin-top:10px;color:#bdbdb9;font-size:15.5px}
+.mgrid .n{display:block;font:600 13px Inter,sans-serif;color:#e39a6b;margin-bottom:16px;letter-spacing:.06em}
+@media(max-width:900px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.mgrid div:nth-child(3){padding-left:0;border-left:0}.mgrid div:nth-child(n+3){border-top:1px solid #333}}
+@media(max-width:560px){.mgrid{grid-template-columns:minmax(0,1fr)}.mgrid div+div{padding-left:0;border-left:0;border-top:1px solid #333}}
+.prods{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
+.prods span{display:flex;flex-direction:column;justify-content:center;min-width:96px;padding:12px 16px;border:1px solid #3a3a38;border-radius:12px;background:rgba(255,255,255,.04);font-size:13.5px;color:#bdbdb9}
+.prods b{font:800 18px/1.1 Archivo,sans-serif;color:#e39a6b;letter-spacing:-.01em;margin-bottom:3px}
 </style>
 <style>
 .za-btn{position:fixed;right:18px;bottom:72px;z-index:9;display:inline-flex;align-items:center;gap:8px;background:var(--char);color:#fff;border:1.5px solid var(--cu);font:600 14px Inter,sans-serif;padding:0 16px;min-height:44px;border-radius:22px;box-shadow:0 6px 20px rgba(0,0,0,.28);cursor:pointer}
@@ -298,7 +311,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <div class="rv">
     <p class="eyebrow">Fuel supply · Republic of South Sudan</p>
     <h1>Reliable fuel supply for South Sudan<span>.</span></h1>
-    <p class="lead">ZAYN Petroleum Company Limited supplies diesel, petrol and lubricants to organisations, government institutions and businesses across South Sudan. We work with licensed depots and transport partners, and manage every order from quotation to a full record of every delivery.</p>
+    <p class="lead">ZAYN Petroleum Company Limited supplies diesel (AGO), petrol (PMS) and Jet A-1 to organisations, government institutions and businesses across South Sudan. We manage the full supply chain, from sourcing at licensed depots to measured delivery at your site, under one contract and with full accountability for every litre.</p>
     <div class="btns"><a class="btn dark" href="#contact">Request a quotation</a><a class="btn line" href="#standards">Our standards</a></div>
   </div>
   <aside class="card snap rv" aria-labelledby="snap-h">
@@ -330,9 +343,10 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <article class="main rv">
       <p class="eyebrow">Core business</p>
       <h3>Fuel supply and delivery</h3>
-      <p>Diesel, petrol and lubricants from licensed depots, delivered by our contracted tanker partners to your location, compound, camp or generator.</p>
+      <p>Sourced from licensed importers and depots in South Sudan and delivered to your location, compound, camp or generator, on a schedule managed by ZAYN.</p>
+      <div class="prods"><span><b>AGO</b>Diesel</span><span><b>PMS</b>Petrol</span><span><b>Jet A-1</b></span></div>
       <ul>
-        <li>Bulk supply for generators, compounds and vehicle fleets</li>
+        <li>Bulk supply for generators, compounds, vehicle fleets and aviation users</li>
         <li>Scheduled deliveries or delivery when you call</li>
         <li>Quantity measured and confirmed on every delivery</li>
         <li>Signed delivery note and matching invoice</li>
@@ -353,8 +367,19 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   </div>
   <div class="also rv">
     <p class="eyebrow" style="margin:0">Also on request</p>
-    <div><h3>Water supply</h3><p>Clean water by tanker or in bottles through our supply partners, and pipeline supply when contracted.</p></div>
+    <div><h3>Water supply</h3><p>Clean water by tanker or in bottles, and pipeline supply when contracted.</p></div>
     <div><h3>Safety equipment (PPE)</h3><p>Safety boots, helmets, gloves, coveralls, reflective vests and first aid kits.</p></div>
+  </div>
+</div></section>
+
+<section class="model" id="model"><div class="wrap">
+  <div class="rv"><p class="eyebrow">Our supply model</p><h2 class="h2">One contract. One invoice. One responsible supplier.</h2>
+  <p class="lead">ZAYN is your supplier, not an agent. We sign the contract, we buy the fuel, we manage the delivery and we answer for the result.</p></div>
+  <div class="mgrid rv">
+    <div><span class="n">01</span><h3>Single point of accountability</h3><p>Your agreement is with ZAYN alone. If anything goes wrong, you call one company, and we put it right.</p></div>
+    <div><span class="n">02</span><h3>Approved supply network</h3><p>Fuel comes from licensed depots. Transport is by tanker operators we check and approve, working under contract to ZAYN and to our rules.</p></div>
+    <div><span class="n">03</span><h3>Quality and quantity control</h3><p>We check the product at loading, record the litres, and confirm the same litres at your site with a signed delivery note.</p></div>
+    <div><span class="n">04</span><h3>Full records</h3><p>Every order is documented from quotation to invoice, so your finance and audit teams can follow every litre.</p></div>
   </div>
 </div></section>
 
@@ -403,7 +428,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 <section class="sec alt cov" id="coverage"><div class="wrap">
   <div class="rv"><p class="eyebrow">Coverage</p><h2 class="h2">From Juba, to wherever you work</h2>
-  <p class="lead">Our head office is in Juba. Together with our contracted transport partners, we deliver by road to our clients' locations across South Sudan. Before every delivery, we agree with you on the route, the time and how to reach your location.</p></div>
+  <p class="lead">Our head office is in Juba. We plan and manage every delivery by road to our clients&rsquo; locations across South Sudan. Before every delivery, we agree with you on the route, the time and how to reach your location.</p></div>
   <ul class="rv">
     <li>Juba and Central Equatoria <span>Head office</span></li>
     <li>Other states of South Sudan <span>By road, planned with you</span></li>
@@ -473,7 +498,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <details><summary>In which currency do you quote and invoice?</summary><p>We quote and invoice in US dollars (USD) or South Sudanese pounds (SSP), as you prefer. Payments go only to our company bank accounts, one for each currency. We never ask for payment to a personal account.</p></details>
     <details><summary>How do you make sure the quantity is correct?</summary><p>Every delivery is measured, recorded and confirmed with a delivery note signed by your representative. Our invoice always matches the signed delivery notes.</p></details>
     <details><summary>Can you deliver outside Juba?</summary><p>Yes. We deliver by road to our clients' locations across South Sudan. Before we deliver, we agree with you on the route, the time and how to reach your location.</p></details>
-    <details><summary>Do you own your trucks and depots?</summary><p>Not yet. We work with licensed fuel depots and contracted tanker operators, and ZAYN manages every order: quotation, scheduling, quality checks, measured delivery, records and invoice. We plan to build our own fleet as we grow.</p></details>
+    <details><summary>Who stores and transports the fuel?</summary><p>ZAYN runs a supply network of licensed fuel depots and approved tanker operators who work under contract to us. We do not own the depots or the tankers today. What matters to you: your contract, your invoice and your contact person are all with ZAYN, and ZAYN is responsible for the full order, including quality, quantity and on-time delivery. Adding our own tankers is part of our growth plan.</p></details>
     <details><summary>Is there a minimum order?</summary><p>No. We welcome first orders of any size, and we are ready to grow with you.</p></details>
     <details><summary>How do I report a concern?</summary><p>Write to info@zaynpetroleum.com, addressed to our management team. Every concern is recorded and followed up, and reports made in good faith are protected.</p></details>
   </div>
@@ -570,22 +595,22 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
         mail=q=>({t:'Email us',href:'mailto:'+MAIL+'?subject='+encodeURIComponent('Question from website')+(q?'&body='+encodeURIComponent(q):''),s:1});
   const K={
     services:{c:'What do you supply?',k:['service','supply','offer','provide','do you do','what do','product','business','sell','water','ppe','safety equipment','helmet','boots','gloves'],
-      a:'ZAYN supplies:\n• Petroleum products: diesel, petrol and lubricants from licensed depots, delivered through our tanker partners\n• Construction: earthworks, building and civil works\n• Building materials: delivered to your location\n\nOn request we also supply water (by tanker, bottles or pipeline, through partners) and safety equipment (PPE).\n\nWe serve organisations, government institutions, contractors and businesses across South Sudan.',
+      a:'ZAYN supplies:\n• Petroleum products: diesel (AGO), petrol (PMS) and Jet A-1 from licensed importers and depots, delivered to your site under one ZAYN contract\n• Construction: earthworks, building and civil works\n• Building materials: delivered to your location\n\nOn request we also supply water (by tanker, bottles or pipeline) and safety equipment (PPE).\n\nWe serve organisations, government institutions, contractors and businesses across South Sudan.',
       b:[quote,{t:'See our services',go:'#services',s:1}]},
     fuel:{c:'Fuel delivery',k:['fuel','diesel','petrol','gasoline','oil','lubricant','generator','tanker','litre','liter','jet','ago','pms'],
-      a:'We supply diesel, petrol and lubricants from licensed depots, delivered by our contracted tanker partners to your location, camp or generator.\n\nEvery delivery is measured and confirmed with a signed delivery note.\n\nTo get a price, tell us the product, quantity, delivery location and date.',
+      a:'We supply diesel (AGO), petrol (PMS) and Jet A-1 from licensed importers and depots, delivered to your location, camp or generator on a schedule managed by ZAYN.\n\nEvery delivery is measured and confirmed with a signed delivery note.\n\nTo get a price, tell us the product, quantity, delivery location and date.',
       b:[quote,wa('Hello ZAYN, I need fuel: ')]},
     quote:{c:'Get a quotation',k:['quote','quotation','price','cost','how much','rate','offer','rfq','tender','bid','order','buy'],
       a:'Prices follow the market, so we give a written quotation for each request, in US dollars (USD) or South Sudanese pounds (SSP).\n\nPlease send:\n1. Product or service\n2. Quantity\n3. Delivery location\n4. Date needed\n\nWe welcome first orders of any size.',
       b:[quote,mail('Quotation request:\nProduct/service:\nQuantity:\nLocation:\nDate:')]},
     areas:{c:'Where do you deliver?',k:['where','deliver','area','location','outside','state','city','town','region','juba','route','site','road','far'],
-      a:'We are based in Juba and, with our contracted transport partners, deliver by road to our clients’ locations across South Sudan.\n\nBefore we deliver, we agree with you on the route, the time and how to reach your location.',
+      a:'We are based in Juba and plan and manage every delivery by road to our clients’ locations across South Sudan.\n\nBefore we deliver, we agree with you on the route, the time and how to reach your location.',
       b:[quote,{t:'Our network',go:'#network',s:1}]},
     docs:{c:'Vendor documents',k:['document','vendor','registration','register','certificate','license','licence','prequal','compliance','paper','tax','tin','profile','capability'],
       a:'For vendor registration we can provide:\n• Certificate of Incorporation (Reg. No. COY-235LJZ)\n• Tax certificate (TIN B202406286M4LGL)\n• Bank confirmation letter\n• Capability statement\n• Health & safety, anti-fraud and PSEA policies',
       b:[mail('Hello ZAYN, please send your vendor registration documents to:'),wa()]},
-    fleet:{c:'Own trucks?',k:['own truck','trucks','truck','fleet','depot','station','tanker','vehicle','own'],
-      a:'Not yet. We work with licensed fuel depots and contracted tanker operators.\n\nZAYN manages every order: quotation, scheduling, quality checks, measured delivery, records and invoice. We plan to build our own fleet as we grow.',
+    fleet:{c:'Who delivers?',k:['own truck','trucks','truck','fleet','depot','station','tanker','vehicle','own'],
+      a:'ZAYN runs a supply network of licensed depots and approved tanker operators under contract to us. We do not own the depots or tankers today.\n\nYour contract, invoice and contact are all with ZAYN, and ZAYN is responsible for the full order: quality, quantity and on-time delivery.',
       b:[quote]},
     pay:{c:'Payment & currency',k:['pay','payment','currency','usd','dollar','ssp','pound','bank','invoice','account','kcb','credit','terms'],
       a:'We quote and invoice in US dollars (USD) or South Sudanese pounds (SSP), as you prefer.\n\nPayments are made only to our company bank accounts, one for each currency. We never ask for payment to a personal account.',
@@ -598,7 +623,7 @@ footer .base{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       b:[quote,wa('Hello ZAYN, I have a construction / materials request: ')]},
     orgs:{c:'For organisations',k:['organisation','organization','government','ministry','agency','international','partner','framework','contract','long term'],
       a:'ZAYN is ready to work with international organisations, government institutions, contractors and private businesses.\n\nWe follow clear standards: USD or SSP invoicing to our company bank accounts, signed delivery notes, and written HSE, anti-fraud and PSEA policies. We can complete vendor registration forms on request.',
-      b:[{t:'Read more',go:'#partners'},mail('Hello ZAYN, we would like to discuss supply with your company.')]},
+      b:[{t:'Read more',go:'#model'},mail('Hello ZAYN, we would like to discuss supply with your company.')]},
     contact:{c:'Contact us',k:['contact','phone','call','email','mail','whatsapp','office','address','reach','talk','speak','person','human','manager'],
       a:'Email: info@zaynpetroleum.com\nWhatsApp (South Sudan): +211 921 648 655\nPhone (USA): +1 651 418 8851\nOffice: City Mall, Malakia, Juba\n\nThe best way is to send your request by email or the quotation form. Our team replies to every message.',
       b:[mail(),wa()]},
